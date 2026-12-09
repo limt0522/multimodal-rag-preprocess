@@ -1,0 +1,37 @@
+{
+    "step": "10_final_validation",
+    "run_time": "2026-11-30 19:30:35",
+    "source_files": {
+        "chunks": "D:\\study\\pycharm\\data_science_and_engineering\\DataFountionn\\multimodal_rag_preprocess\\processed\\step10\\transformed_chunks.jsonl",
+        "qa": "D:\\study\\pycharm\\data_science_and_engineering\\DataFountionn\\multimodal_rag_preprocess\\processed\\step10\\transformed_qa.jsonl",
+        "images": "D:\\study\\pycharm\\data_science_and_engineering\\DataFountionn\\multimodal_rag_preprocess\\processed\\step3\\image_metadata.jsonl"
+    },
+    "text_statistics": {
+        "total_chunks": 2268,
+        "empty_chunks": 0,
+        "duplicate_chunk_ids": 0,
+        "unique_chunk_ids": 2268
+    },
+    "image_statistics": {
+        "image_metadata_records": 2608,
+        "unique_image_ids": 2608,
+        "total_image_refs": 793,
+        "unique_image_refs": 787,
+        "chunks_with_images": 154,
+        "missing_image_metadata": 0,
+        "missing_image_files": 0,
+        "image_reference_errors": 0
+    },
+    "qa_statistics": {
+        "total_qa": 340,
+        "empty_questions": 0,
+        "empty_answers": 0,
+        "duplicate_qa_ids": 0
+    },
+    "validation": {
+        "chunk_errors": 0,
+        "qa_errors": 0,
+        "image_errors": 0,
+        "passed": true
+    }
+}

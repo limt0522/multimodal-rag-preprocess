@@ -1,0 +1,18 @@
+{
+    "dataset_name": "Multimodal RAG Dataset",
+    "version": "1.0",
+    "creation_time": "2026-11-30 19:30:35",
+    "data_files": {
+        "multimodal_chunks": "final_multimodal_chunks.jsonl",
+        "qa": "final_qa.jsonl",
+        "image_metadata": "final_image_metadata.jsonl"
+    },
+    "statistics": {
+        "text_chunks": 2268,
+        "qa_records": 340,
+        "image_metadata": 2608,
+        "chunks_with_images": 154,
+        "unique_image_refs": 787
+    },
+    "validation_passed": true
+}
