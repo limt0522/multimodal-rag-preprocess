@@ -1,0 +1,18 @@
+{
+  "project_root": "D:\\study\\pycharm\\data_science_and_engineering\\DataFountionn\\multimodal_rag_preprocess",
+  "raw_data_root": "D:\\study\\pycharm\\data_science_and_engineering\\DataFountionn\\multimodal_rag_preprocess\\data\\raw",
+  "total_files": 2631,
+  "total_size_bytes": 154180285,
+  "text_candidate_files": 23,
+  "image_files": 2608,
+  "other_files": 0,
+  "pic_reference_count": 2606,
+  "unreadable_text_files": [],
+  "file_type_counts": {
+    ".csv": 2,
+    ".jpg": 2405,
+    ".png": 203,
+    ".txt": 21
+  },
+  "next_step_note": "Inventory only; no raw data changed. Validate file paths and PIC IDs before proceeding."
+}
